@@ -1,0 +1,15 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. An empty indoor basketball arena just after the final buzzer, seen from a low angle near the baseline: a single plain orange basketball with a smooth surface and a few simple curved lines, no stitching and no markings, resting alone on the polished wooden court floor in the center of the picture under one warm spotlight; above it in the upper middle a plain glass backboard with an orange rim and a white net hanging still; at the side a plain wooden team bench with a folded white towel and two plain unlabeled water bottles left behind; rows of empty muted teal seats rising into soft shadow all around; the court floor has only plain painted boundary lines. Quiet, tense, the moment after a narrow loss mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No scoreboard, no shot clock, no banners or flags, no advertising boards, no lettering or emblem on the floor or backboard, no window, no outdoor view.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-11-30 01회차 (07:37 자동) 스포츠
+# Figma 노드 201:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람 없음, 전광판·현수막 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 공을 크게(Z 1.5~1.58), 이후 골대 쪽으로 이동(Z 1.3~1.34). 카드 focus 50% 45%.
+# 훅: "29점 넣은 문유현, 종료 2초 전 실점에 승리는 없었다" (대비·반전, hookscore 59.7), mood tense, 마스코트 surprised.
+# 사실 확인: fact-checker 판정 FIX 2건(점프볼과 어순이 비슷한 문장 2곳) 적힌 대로 반영. 선택 사항 "센터"(한 곳에만 있는 표현)도 뺌.
+# 출처: 연합뉴스 AKR20261130007600007, 점프볼 ncode=1065547785519211 (서로 독립적으로 쓴 기사. 점프볼은 fetch 403 이라 firecrawl_scrape 1회).
+# 두 기사가 달라서 뺀 것: 조 순위(3위/4위), 양홍석 리바운드(6/7), 역전슛 시각 "8초 전"(한 곳), 알수와일렘 키 208cm(한 곳), 감독 이름 표기.
+# 다른 후보: 사무실 녹음기 선고유예(한 곳 기사뿐이라 제외), LA 여진(사람이 안 보이는 소식), 스페인 총선(정치).
