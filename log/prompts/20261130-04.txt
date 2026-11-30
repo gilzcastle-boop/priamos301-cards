@@ -1,0 +1,18 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. An empty Korean high school classroom just after an exam has ended, late afternoon: rows of small wooden student desks with metal legs and matching chairs; in the center of the picture one desk stands slightly forward with its chair pushed back, and on its bare wooden top lies a single black felt-tip marking pen with its cap off; all other desks are completely bare; at the front a plain dark green chalkboard wiped completely clean and a plain wooden teacher's podium; tall side windows let in warm orange light and show only plain evening sky and bare tree branches; long shadows of the desks on the worn wooden floor. Quiet, tense, something left unfinished mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No wall clock, no calendar, no notice board, no flag, no bags, no writing on the chalkboard, no lettering on the pen.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-11-30 04회차 (20:37 자동) 사회
+# Figma 노드 204:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람 없음, 시계·게시판·종이 없음, 칠판에 글씨 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 책상 위 펜을 크게(Z 1.3~1.38), 이후 교실 전체(Z 1.0). 카드 focus 55% 50%.
+# 훅: "답 6개, 시험 끝난 뒤 반영, 답안지엔 누가 적어 넣었을까?" (질문, hookscore 55.3), mood tense, 마스코트 surprised.
+# 주제 선정: 2026-11-30 주간 점검에서 '우선'에 넣은 "시험·수험 현장의 장면이 보이는 이야기"에 해당.
+# 사실 확인: fact-checker 판정 FIX. 적힌 대로 반영한 것: 훅 첫 줄(학생 주장인 "2분 빨랐던 시계"를 사실처럼 단정했고, "빈칸을 채운 건 학생이 아니었다"가 답을 지어 넣었다는 뜻으로 읽힐 수 있어 교체), 캡션 4곳(연합과 어순이 비슷한 문장 2곳, 조사 출처 밝히기, 학교 입장 "문제가 없다며 유지" 추가), 카드 3장 본문, 릴스 첫 자막("조사 결과" 추가), 질문 문구("구제" → "이의 제기").
+# 규칙에 맞춘 조정 1건: 판정이 준 훅 둘째 줄 "답안지엔 학교장이 직접 적었다"는 hookscore 43.3 이라 새 주장 없이 질문형 "답안지엔 누가 적어 넣었을까?"로 바꿈(답은 릴스 첫 자막과 본문에 있음).
+# 출처: 연합뉴스 AKR20261130142200061, 경인일보 article/1775596 (따로 취재한 기사. 경인일보는 fetch 403 이라 firecrawl_scrape 1회).
+# 미성년자 보호: 학교 이름, 학급, 성별, 이름, "사립"을 쓰지 않음. 해시태그에도 지역명을 넣지 않음.
+# 한 곳에만 있어 뺀 것: 시험·위원회 날짜, 학부모 간담회 발언, 학교장 입장문, 안내 방송·시험 시간 내용, 감사 시작일.
+# 다른 후보: 지하철 심폐소생술 여중생 3명 표창(미성년자 이름과 학교가 기사에 실려 제외), 미국 수감자 탈주 뒤 체포(한 곳 기사만 확인), 세무사 수석 구속영장 청구(후속 절차).
