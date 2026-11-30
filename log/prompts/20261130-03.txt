@@ -1,0 +1,17 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. An empty football stadium at dusk in late autumn, seen from the grass near the touchline: in the center of the picture a plain white football with a few simple curved panel lines, no stitching and no markings, lies still on the green pitch right beside the white touchline; a little behind it a plain corner flag on a thin pole hangs limp; beyond the low plain barrier rise rows of completely empty dark red seats of an old stand with a simple roof; tall floodlight masts glow against an orange and teal evening sky; a few fallen leaves on the grass. Quiet, heavy, the game has stopped mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No scoreboard, no advertising boards, no banners or scarves, no club crest, no seat numbers, no goal net lettering, no cameras.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-11-30 03회차 (17:37 자동) 스포츠
+# Figma 노드 203:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람 없음, 전광판·광고판·현수막 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 공을 크게(Z 1.5~1.58, 공이 아래쪽에 있어 밑부분이 제목 상자에 조금 가려짐), 이후 빈 관중석 전체(Z 1.0). 카드 focus 45% 50%.
+# 훅: "24세 양현준의 리그 첫 도움, 5분 뒤 온 건 박수가 아니었다" (대비·반전, hookscore 56.8), mood tense.
+# 마스코트: 피해자가 있는 기사라 표정 sad(앞장 "마음이 무거워요"), 맞장구는 "양현준 선수 힘내요!"로 바꿈.
+# 사실 확인: fact-checker 판정 PASS. 선택 사항 2건 반영(연합과 앞부분이 비슷한 캡션 문장 1곳 다시 씀, 마스코트 표정 surprised → sad).
+# 출처: 연합뉴스 AKR20261130014900007, 한국일보 A2026113013270000979, 경향신문 202611301443001, 뉴시스 NISX20261130_0003887962 (뉴시스는 연합과 문장이 비슷해 독립 기사로 세지 않음. 독립 근거는 연합·한국일보·경향 세 갈래).
+# 수사 중인 일이라 관중의 행위를 단정하지 않고 "동작이 있었다며 주심에게 알렸다", "혐의로 체포"로 씀. 체포된 사람은 "36세 남성"으로만 씀.
+# 한 곳에만 있어 뺀 것: 동점골 시각, 주심 이름, 셀틱 구단 성명, "크게 낙담" 발언. 순위·승점과 다른 선수 사례·통계는 길어서 뺌.
+# 다른 후보: 뮤지컬 배우 결혼 발표(앞으로 있을 일), 악플러 벌금형(절차·결과), AI 활용곡 제작진 입장(02회차 후속이지만 같은 날 두 번은 올리지 않음).
