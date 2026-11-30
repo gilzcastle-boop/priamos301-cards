@@ -1,0 +1,17 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. A large empty concert stage seen from the back of the stage looking out toward the dark arena, before the show begins: in the center of the picture seven slim silver microphone stands stand side by side in a neat row under warm orange spotlights; beyond them the huge dark arena is filled with countless tiny warm glowing dots of light like a sea of stars, with no figures visible; plain stage floor with a few strips of cream and orange confetti; simple round stage lamps on a plain truss overhead. Bright, proud, celebratory mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No banners, no flags, no cameras, no speakers with dials, no instruments with brand marks.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-12-01 01회차 (07:37 자동) 연예
+# Figma 노드 206:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람 없음(객석은 불빛 점으로만), 현수막·화면 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 가운데 마이크 세 대를 크게(Z 1.3~1.38, 마이크 머리가 제목 상자 위), 이후 무대 전체(Z 1.0). 카드 focus 50% 45%.
+# 훅: "전체 18위 BTS, 그룹 부문에서는 몇 위였을까?" (질문, hookscore 58.2), mood upbeat, 마스코트 happy.
+# 사실 확인: fact-checker 판정 FIX. 처음 훅 "그룹 부문 1위는 내주지 않았다"는 지난해에도 1위였다는 인상을 줘서 뺌(지난해 순위는 기사에 없음).
+#   규칙에 맞춘 조정: 판정에 적힌 대체 훅 "그룹 부문에서는 1위"는 hookscore 50.6 이라 기준(55) 미달. 새 주장 없이 질문형으로 바꿈. 답(1위)은 릴스 첫 자막과 본문 첫 문장에 있음.
+#   헌트릭스·캣츠아이·스트레이 키즈·제니 순위는 '톱 아티스트' 종합 순위라고 캡션·카드·릴스에 밝힘. 릴스 둘째 자막은 한 줄이 넘쳐 3줄로 나눔(내용 그대로).
+# 출처: 연합뉴스 AKR20261201008200075, 뉴시스 NISX20261201_0003889707 (뉴시스는 fetch 가 뒷부분만 받아 firecrawl_scrape 1회로 본문 전체 확인).
+#   두 기사 모두 빌보드 발표를 바탕으로 해 완전히 독립이라고 단정할 수 없음. 순위와 날짜는 두 기사가 일치.
+# 한 곳에만 있어 뺀 것: 통산 세 번째 1위·역대 최초 3회·다른 차트와 앨범·곡 순위(뉴시스만), 2017년 10위·2018년 8위·약 4년 공백·전체 1위 가수(연합만), 듀오/그룹 부문 2·3위(뉴시스만).
