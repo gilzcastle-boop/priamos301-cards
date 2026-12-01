@@ -1,0 +1,21 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. An empty university exam room seen from the back of the room: neat rows of plain wooden desks and chairs, and in the center of the picture one single chair pushed back away from its desk, with a lone pencil and an eraser left on that desktop; at the far side of the room the classroom door stands half open, and a long strip of cold light from the corridor falls across the floor toward the empty desk; tall windows with pale late-afternoon light, a plain dark blackboard with nothing on it. Tense, quiet, uneasy mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No clocks, no exam sheets, no notebooks, no phones, no cameras, no chalk writing, no door plates, no calendars.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-12-01 04회차 (20:37 자동) 사회
+# Figma 노드 210:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음(칠판은 빈 칠판), 사람 없음, 시계·시험지·전자기기 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 의자가 밀려난 빈 책상을 크게(Z 1.3~1.38, 책상 위 연필이 제목 상자 위), 이후 교실 전체(Z 1.0). 카드 focus 50% 55%.
+# 훅: "논술 보던 20대 수험생, 화장실 다녀오자 감독관은 넘기지 않았다" (대비·반전, hookscore 56.7), mood tense, 마스코트 surprised.
+# 주제 우선순위: 시험·수험 현장의 장면이 보이는 이야기(2026-11-30 추가 항목)로 고름.
+# 사실 확인: fact-checker 판정 FIX. 사실 오류는 없고 적힌 대로 6곳 고침.
+#   기사 문장과 거의 같던 감독관 문장 다시 씀(캡션·카드), "카메라를 쓴 혐의" → "몸에 숨긴 채 시험을 본 혐의",
+#   카드 소제목 "들킨 순간" → "이상 포착", 심문 일정 "2일 열립니다" → "2일 열릴 예정"(캡션·카드·릴스).
+#   권고 사항도 반영: stamp "구속영장" → "영장신청"(구속된 것처럼 읽히지 않게).
+# 출처: 연합뉴스 AKR20261201084852004, 한겨레 society_general/1289918, 이데일리 newsId=04680566645674256, 머니투데이 2026120111022223661.
+#   연합과 이데일리는 일부 문장이 거의 같음. 한겨레와 머니투데이는 따로 쓴 글. 2일 심문과 다른 대학 2곳 정황은 연합·이데일리 두 곳에만 있음.
+# 피의자는 실명 없이 "A씨", "20대 남성"으로만 씀. 혐의 단계임을 캡션에 밝힘.
+# 한 곳에만 있어 뺀 것: 추가 2건 "자백"·약학대학·앞선 두 번 미적발·이어폰 없음(연합만), 화장실에 오래 있었다·20대 후반·공범 수사(한겨레만), 압수물 목록·교육부 지침.
+# 다른 후보: 배우·가수 부부 출산(여전히 소속사 확인 없음), 음악방송 1위 논란 제작진 입장(후속), 바티칸 벽화 자화상 확인, 작사가 별세.
