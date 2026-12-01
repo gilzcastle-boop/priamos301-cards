@@ -1,0 +1,18 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. A small empty music audition room seen from the side: in the center of the picture a single silver microphone on a stand waits under one warm round spotlight on a low wooden stage, with an acoustic guitar resting on a guitar stand beside it and a plain wooden stool; in the foreground on the right, a long plain judges' desk with three empty chairs and three plain glasses of water; heavy teal curtains behind the stage, wooden floorboards, a couple of plain stage lamps on the ceiling. Hopeful, excited, expectant mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No name plates, no score cards, no banners, no cameras, no clipboards, no brand marks on the guitar or microphone.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-12-01 03회차 (17:37 자동) 연예
+# Figma 노드 209:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람 없음, 이름표·점수판·화면 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 마이크·기타·의자를 크게(Z 1.3~1.38, 마이크가 제목 상자 위), 이후 무대와 심사석(Z 1.0). 카드 focus 40% 45%.
+# 훅: "8시즌으로 멈췄던 슈퍼스타K, 끝이 아니었다, 11년 만에 돌아온다" (대비·반전, hookscore 61.2), mood upbeat, 마스코트 happy.
+# 사실 확인: fact-checker 판정 PASS, 고친 곳 없음.
+# 출처: 연합뉴스 AKR20261201048600005, 조선비즈 연예 GRRDMYRWGUZTSYJXMYZDIMRRGM, 머니투데이 2026120109427267354.
+#   세 기사 모두 방송사 보도자료를 바탕으로 쓴 글로 보임(제작진 발언이 거의 같음). 숫자와 날짜는 세 글이 일치.
+# 캡션에는 방송사 이름을 쓰지 않고 "방송사"로만 씀(계정 규칙).
+# 뺀 것: 제작진 발언, 지원 경로(메신저·SNS), 2차 예선·온라인 오디션·투어.
+# 먼저 본 후보: 배우·가수 부부 첫 딸 출산(통신사 한 곳의 "방송계에 따르면" 보도뿐이고 다른 기사와 출산일이 엇갈려 제외. 소속사 확인이 나오면 다시 볼 수 있음).
+#   다른 후보: 덴마크 몰래카메라 방송 논란(10~11월 일), 비번 소방관 구조(비슷한 주제 성적 낮음), 배우 15년 만의 예능 MC(내년 방송 예고).
