@@ -1,0 +1,17 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. An empty football stadium at golden sunset, seen from pitch level: in the center of the picture, on the green grass, a small plain wooden pedestal holds a shining golden ball trophy, a simple smooth golden sphere on a short plain stem with no engraving; a classic plain leather football rests on the grass beside the pedestal; behind them a white goal with a plain net, empty rows of teal seats in the stands with no figures, tall floodlight masts glowing warm, a few strips of cream and orange confetti on the grass. Bright, proud, celebratory mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No scoreboards, no advertising boards around the pitch, no banners, no flags, no jerseys, no plaques, no emblems or crests on the trophy or the ball.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-12-01 02회차 (11:37 자동) 스포츠
+# Figma 노드 208:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람 없음(객석은 빈 좌석), 전광판·광고판·깃발 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 황금 공 트로피를 크게(Z 1.3~1.38, 트로피가 제목 상자 위), 이후 경기장 전체(Z 1.0). 카드 focus 50% 45%.
+# 훅: "353점 받은 1위 이강인, 2위도 다른 나라 선수가 아니었다" (대비·반전, hookscore 59.7), mood upbeat, 마스코트 happy.
+# 사실 확인: fact-checker 판정 PASS. 선택 사항 1곳("190점이나 됩니다" → "190점입니다")만 반영.
+# 출처: 연합뉴스 AKR20261201030000007, AllFootball articles/6147039 (영문 축구 매체. fetch 가 안 돼 firecrawl_scrape 1회).
+#   경향·한겨레·KBS·한국일보 기사는 연합 문장을 거의 그대로 옮긴 글이라 독립 출처로 세지 않음.
+#   두 출처 모두 같은 주최 측 발표에서 나왔을 수 있음. 점수·규칙은 두 글이 일치. 주최 측 공식 페이지의 결과 글은 찾지 못함.
+# 한 곳에만 있어 뺀 것: 이강인 "첫" 수상, 손흥민 통산 10회 최다 수상, 챔피언스리그 2연패·리그1 3연패(연합만), 95명이 이강인을 투표지에 넣음·4위 이하 순위·출전 경기 수(AllFootball 만).
+# 분류: 앞 두 건이 연예라 이번에는 연예를 피함. 다른 후보: 아이돌 의병 전역(연예, 건강 정보), 중학교 흉기 사건 후속(피해자 사망, 학교 사건이라 제외), 골프 선수 복귀 예고(앞으로 있을 일).
