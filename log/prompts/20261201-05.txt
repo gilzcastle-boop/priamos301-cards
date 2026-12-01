@@ -1,0 +1,16 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. An empty indoor volleyball court at night after a match, seen from low behind the service line: in the center of the picture a single plain white-and-teal volleyball rests on the polished wooden floor just behind the end line, with the tall net stretched across the middle of the court under bright warm arena lights; empty rows of plain orange seats rising in the dark stands on both sides with no figures, a few plain towels and water bottles left on an empty team bench at the side, warm light reflecting on the glossy floor. Tense, triumphant, after-the-battle mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No scoreboards, no banners, no flags, no advertising boards, no jerseys with numbers, no logos on the ball, the net or the bottles.
+
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-12-01 05회차 (22:37 자동) 스포츠
+# Figma 노드 211:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음(공·네트·물병에 표시 없음), 사람 없음, 전광판·광고판 없음. 손대지 않고 그대로 사용.
+# 구도: 릴스는 앞 4초 바닥의 배구공을 크게(Z 1.5~1.58, cy 680. 공이 낮아 윗부분만 제목 상자 위로 보임), 이후 코트와 네트 전체(Z 1.0). 카드 focus 55% 60%.
+# 훅: "4시즌 뛴 친정팀에 돌아온 비예나는 봐주지 않았다" (대비·반전, hookscore 58.2), mood tense, 마스코트 surprised.
+# 사실 확인: fact-checker 판정 FIX 1곳. 처음 훅 "돌아온 비예나에게 봐주기는 없었다"는 친정팀이 비예나를 봐주지 않은 것처럼 읽혀 주어를 비예나로 바꿈(캡션·카드·릴스).
+# 출처: 연합뉴스 AKR20261201190951007, 스포츠경향 202612012227003, 이데일리 newsId=04792086645674256.
+#   순위가 기사마다 달라(5위/4위/5위) 순위는 넣지 않음.
+# 뺀 것: 순위, KB 최하위, 2024-25 득점왕(스포츠경향만), 세트별 세부 점수 흐름, 블로킹 선수 이름, 여자부 경기.
+# 다른 후보: 포항 ACLE 첫 승(기사 안에 2-0 승리와 2-1 승리가 함께 적혀 있어 제외), 작사가 별세(이름이 낯선 사람의 부고), 대전 흉기 사건(피해자 신상 우려).
