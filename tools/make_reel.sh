@@ -3,6 +3,8 @@
 #   tools/make_reel.sh spec.json out.mp4
 # Frames come from tools/reel.js, the music bed from tools/lofi.py or tools/bgm.py (original, no licensed audio).
 set -euo pipefail
+# The music bed needs numpy; some cloud environments start without it.
+python3 -c "import numpy" 2>/dev/null || python3 -m pip install -q numpy || python3 -m pip install -q --break-system-packages numpy
 spec=$1; out=$2
 here=$(cd "$(dirname "$0")" && pwd)
 work=$(mktemp -d)

@@ -18,6 +18,7 @@ description: >-
 cd /home/user/priamos301-cards && git pull origin main
 D=$(TZ=Asia/Seoul date +%Y%m%d)                     # 오늘 날짜(한국)
 W=$(mktemp -d)                                       # 작업 폴더 (저장소 밖)
+python3 -c "import numpy" 2>/dev/null || python3 -m pip install -q numpy || python3 -m pip install -q --break-system-packages numpy   # 릴스 배경음(tools/bgm.py, lofi.py)에 필요. 2026-12-01 환경에 없어 렌더가 한 번 실패했다
 ```
 
 - **늦게 도착한 회차는 원래 날짜로 센다(2026-11-26 사용자 결정)**: 예약 알림에 적힌 발사 시각(`This task fired at ...`)의 한국 날짜가 지금 한국 날짜보다 앞이면(예: 22:37 회차가 자정을 넘겨 도착), `D` 를 그 **원래 날짜**로 잡는다. 파일 이름·`NN`·아래 "자동 5개" 세기·`log/posted.md` 날짜 칸이 모두 원래 날짜를 따르고, 새 날짜의 5회에서는 빼지 않는다. 시각 칸에는 실제 게시 시각을 적고 제목 끝에 `(MM/DD 회차 지연 게시)` 를 붙인다. 카드·릴스 화면에 찍히는 날짜는 실제 게시일로 둔다. 원래 날짜에서 하루 넘게 지난 알림은 게시하지 않고 보고만 한다(묵은 뉴스가 되기 때문).
@@ -325,7 +326,8 @@ ffmpeg -v error -y -i reels/$D-$NN.mp4 -vf "select='eq(n\,30)+eq(n\,100)+eq(n\,1
 
 ## 5. 게시
 
-1. `git add cards/$D-$NN* reels/$D-$NN.* log/prompts/$D-$NN.txt` → 커밋(세션의 커밋 서명 규칙을 따른다) → `git push -u origin main`.
+1. `git add cards/$D-$NN* reels/$D-$NN.* log/prompts/$D-$NN.txt` → 커밋(세션의 커밋 서명 규칙을 따른다) → `git push origin HEAD:main`.
+   - 예약 세션은 `main` 이 아닌 세션 기본 브랜치(`claude/...`)에서 시작할 수 있다. 그때 `git push -u origin main` 은 로컬 `main` 을 올려 "Everything up-to-date" 로 끝나고 raw 주소가 404 가 된다(2026-12-01 겪음). 그래서 항상 `HEAD:main` 으로 올리고, 거절되면 `git pull --rebase origin main` 뒤 다시 올린다. 강제 push 는 하지 않는다.
 2. 캐러셀 여섯 장(`cards/$D-$NN-c1.jpg`~`-c4.jpg`, `cards/$D-$NN.jpg`, `cards/$D-$NN-end.jpg`)과 릴스 mp4의 `https://raw.githubusercontent.com/gilzcastle-boop/priamos301-cards/main/...` 주소가 모두 200인지 확인한다.
 3. `/me/media` 에서 같은 캡션 첫 줄이 유형별(CAROUSEL_ALBUM / VIDEO)로 이미 있으면 그 유형은 올리지 않는다.
 4. 캐러셀 먼저, 릴스 나중. 릴스는 `share_to_feed=false` 로 올려 **릴스 칸에만** 나오고 게시물 칸에는 캐러셀만 남는다(사용자 결정 "릴스는 릴스 칸에만", 2026-10-28):
@@ -337,7 +339,7 @@ ffmpeg -v error -y -i reels/$D-$NN.mp4 -vf "select='eq(n\,30)+eq(n\,100)+eq(n\,1
 
 ## 6. 기록과 보고
 
-- `log/posted.md` 표에 한 줄 추가: 날짜, 번호, 시각(한국, 예약 작업이 돌린 회차면 `06:58 자동`처럼 `자동`을 붙인다), 분류, 제목, 출처 기사 주소 2개, 카드(캐러셀) 링크, 릴스 링크, `훅 공식 / mood / 릴스 길이`(예: `대비·반전 / tense / 11s`). 커밋하고 push. 마지막 칸은 priamos-weekly 가 무엇이 통했는지 가르는 데 쓴다.
+- `log/posted.md` 표에 한 줄 추가: 날짜, 번호, 시각(한국, 예약 작업이 돌린 회차면 `06:58 자동`처럼 `자동`을 붙인다), 분류, 제목, 출처 기사 주소 2개, 카드(캐러셀) 링크, 릴스 링크, `훅 공식 / mood / 릴스 길이`(예: `대비·반전 / tense / 11s`). 커밋하고 `git push origin HEAD:main`. 마지막 칸은 priamos-weekly 가 무엇이 통했는지 가르는 데 쓴다.
 - 한국어로 짧게 보고: 올린 제목과 링크 2개, 확인한 출처 2곳, fact-checker 판정, 고른 훅 공식과 배경음, 건너뛴 후보와 이유. 끝에 "내가 읽어야 할 것" / "내가 해야하는 것".
 
 ## 법·저작권 규칙 (2026-10-26 전수 점검 결과, 매 회차 지킨다)
