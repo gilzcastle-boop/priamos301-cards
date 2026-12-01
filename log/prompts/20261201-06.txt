@@ -1,0 +1,11 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. An empty Korean indoor martial arts practice hall on a quiet late-autumn afternoon: in the center foreground a plain wooden bench holding a neatly folded white martial arts uniform with a plain black belt, a plain dark knee brace and a pair of plain wooden crutches leaning against the bench; behind it a wide floor of soft blue and red interlocking practice mats, a row of plain padded kicking targets hanging on a wall rack, tall windows with warm low sunlight slanting across the mats, a few bare autumn trees outside under a pale sky. Quiet, hopeful, recovering mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No flags, no emblems or patches on the uniform, no logos on the brace or targets, no clocks.
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-12-01 06회차 (사용자 직접 요청 "이번만 지금 하나 올려") 연예
+# Figma 노드 212:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람·얼굴 없음, 표지판·화면 없음. 손대지 않고 그대로 사용.
+# 훅(릴스): "3개월 먼저 전역한 호시 / 무릎 인대가 끊어졌었다" (숫자, hookscore 59.6), 캡션 첫 줄은 대비·반전. mood lofi, 마스코트 calm.
+# 사실 확인: fact-checker FIX → 릴스 line1·2, 캡션 인용, 카드 3장 소제목 따옴표, 문장 하나 고쳐 씀.
+# 출처: 조선비즈 75AFZL77SNDKNPGLCTROGAUIHI, 한국일보 A2026120117130005708, 뉴시스 NISX20261201_0003891360.
+# 다른 후보: 강릉 산불(주택 잔불 의심), 작사가 조운파 별세, 리움미술관 방화(실제 시설이라 그림 제약).
