@@ -1,0 +1,11 @@
+Hand-drawn Japanese TV anime illustration in a warm retro 1980s-90s cel animation style: thin, slightly rough pencil line art, flat cel colors with simple two-tone shading, warm orange, tomato red and muted teal palette, soft film grain and faded print texture, nostalgic mood, a highly detailed lived-in background. Blended with a 1950s American magazine advertisement feel: bold simple shapes and cream paper tones.
+Scene: Clearly a hand-drawn anime background painting, not a photo: every shape has a visible ink outline and flat cel color. A quiet, ordinary Korean hotel room at early winter dawn: in the left foreground a large plain tomato-red hard-shell suitcase standing upright beside the door with a plain knitted scarf and a plain cap resting on top of it, a plain winter coat draped over a simple armchair, a neatly made bed with plain bedding, a small round table with a plain ceramic cup; on the right a wide window with the curtain half open, showing a pale cold dawn sky over plain, unnamed apartment blocks and low rounded hills, with one very small, distant, plain airplane silhouette crossing the sky. Calm, private, slightly watchful mood. No people. No signs, no posters, no picture frames or photos, no papers or books, no screens or digital displays, no machines with panels or switches, no packaging or labels, no famous towers, bridges, buildings or landmarks, no faces anywhere in the background, no characters of any language anywhere. No luggage tags, no stickers on the suitcase, no clocks, no telephone, no television, no door number plate.
+Many small, carefully drawn details. Wide 3:2 composition. Absolutely no text, letters, numbers, logos or watermarks anywhere. No real or famous people. No blood or gore.
+
+# 2026-12-03 01회차 (자동 07:37) 연예
+# Figma 노드 218:2, gpt-image-2.5-sunburst, 1536x1024. 한 번에 통과, 다시 그리지 않음.
+# 검수: 글자·숫자·로고 없음, 사람·얼굴 없음, 표지판·화면 없음, 명소 없음. 손대지 않고 그대로 사용.
+# 훅(릴스): "박보검 항공편 판매 글에 / 5개 조항으로 중단 경고" (대비·반전, hookscore 58.2). mood lofi, 마스코트 calm.
+# 사실 확인: fact-checker FIX → 캡션 3문장, 카드 요점 2곳 고쳐 씀.
+# 출처: 연합뉴스 AKR20261202134600005, 한겨레 1290188.
+# 다른 후보: 수리온 헬기 부품 고속도로 낙하(군사, 보통), 양홍원 길거리 몸싸움(입건 없이 종결).
