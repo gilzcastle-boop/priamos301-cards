@@ -28,9 +28,9 @@ python3 -c "import numpy" 2>/dev/null || python3 -m pip install -q numpy || pyth
   - API 게시 한도: `GET https://graph.instagram.com/v26.0/<ig_id>/content_publishing_limit?fields=quota_usage,config`
     (`ig_id`는 `/me?fields=user_id`)의 `quota_usage`가 `config.quota_total`의 절반을 넘었다.
   - 예약 작업 프롬프트가 지금 회차를 건너뛰라고 했다.
-  - **인스타 토큰이 죽었다**: `curl -s "https://graph.instagram.com/v26.0/me?fields=username"` 이 `OAuthException` 190(만료·무효)을 돌려준다. 이때는 바로 PushNotification 으로 알린다: "인스타 토큰이 만료돼 자동 게시가 멈췄습니다. Meta 앱 대시보드 > Instagram > 'Instagram 로그인이 포함된 API 설정' 페이지에서 토큰을 새로 발급해 환경의 graph.instagram.com 비밀을 바꿔 주세요." (2026-12-24 만료로 5일간 게시가 멈췄는데 알림이 늦었다.)
-- **토큰 만료 예고 (게시는 계속한다)**: `log/ig-token.md` 의 `warn_from` 이 오늘(한국) 이전이면, 그 회차 보고와 함께 PushNotification 으로 "인스타 토큰이 <expires_about> 쯤 만료됩니다. 미리 새로 발급해 주세요."를 보낸다. 토큰은 자동으로 연장할 수 없다(프록시가 `refresh_access_token` 주소에 토큰을 넣지 않는다, 2026-12-29 확인). 사용자가 새로 발급했다고 하면 `log/ig-token.md` 날짜를 고친다.
+  - **인스타 토큰이 죽었다**: `curl -s "https://graph.instagram.com/v26.0/me?fields=username"` 이 `OAuthException` 190(만료·무효)을 돌려준다. 이때는 바로 PushNotification 으로 알린다: "인스타 토큰이 만료돼 자동 게시가 멈췄습니다. Meta 앱 대시보드 > Instagram > 'Instagram 로그인이 포함된 API 설정' 페이지에서 토큰을 새로 발급한 뒤, 환경의 네트워크 비밀에서 graph.instagram.com 옛 항목을 통째로 지우고 새 토큰으로 다시 추가해 주세요." (옛 항목을 지우지 않고 저장하면 옛 토큰이 계속 쓰인다, 2026-12-29 확인.) (2026-12-24 만료로 5일간 게시가 멈췄는데 알림이 늦었다.)
   - **그림을 받을 길이 없다**: `curl -s -o /dev/null -w '%{http_code}' --max-time 15 https://www.figma.com/` 이 `000`(네트워크 정책 차단)이고, `log/figma-status.md` 의 `screenshot_blocked_until` 날짜가 오늘(한국) 이후다. 기사·사실 확인·그림 크레딧을 쓰기 전에 여기서 멈춘다. 두 조건 중 하나라도 풀리면 진행한다.
+- **토큰 만료 예고 (게시는 계속한다)**: `log/ig-token.md` 의 `warn_from` 이 오늘(한국) 이전이면, 그 회차 보고와 함께 PushNotification 으로 "인스타 토큰이 <expires_about> 쯤 만료됩니다. 미리 새로 발급해 주세요."를 보낸다. 토큰은 자동으로 연장할 수 없다(프록시가 `refresh_access_token` 주소에 토큰을 넣지 않는다, 2026-12-29 확인). 사용자가 새로 발급했다고 하면 `log/ig-token.md` 날짜를 고친다.
 
 ## 1. 뉴스 고르기
 
